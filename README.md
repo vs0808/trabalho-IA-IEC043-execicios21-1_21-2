@@ -1,6 +1,6 @@
 # Exercicios 21.1 e 21.2 - ILP / MINIHYPER
 
-Este projeto contem uma resolucao modular e didatica dos exercicios 21.1 e 21.2 do capitulo sobre Inductive Logic Programming.
+Este projeto contem uma resolução modular e didatica dos exercicios 21.1 e 21.2 do capitulo sobre Inductive Logic Programming.
 
 ## Arquivos
 
